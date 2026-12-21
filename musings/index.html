@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Motherhood Musings | Just a Minute</title>
+  <meta name="description" content="43 Motherhood Musings from past issues of Just a Minute. Filter by mood — Food for thought, Touched, or Hard truth — or hit Surprise me." />
+  <link rel="canonical" href="https://justamin.com/musings/" />
+  <meta property="og:site_name" content="Just a Minute" />
+  <meta property="og:title" content="Motherhood Musings | Just a Minute" />
+  <meta property="og:description" content="43 Motherhood Musings from past issues of Just a Minute." />
+  <meta property="og:url" content="https://justamin.com/musings/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://justamin.com/assets/img/og-jam.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Motherhood Musings | Just a Minute" />
+  <meta name="twitter:image" content="https://justamin.com/assets/img/og-jam.png" />
+  <link rel="icon" type="image/png" href="/assets/img/favicon-jam-mug.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  <link rel="stylesheet" href="/assets/css/site.css" />
+  <link rel="stylesheet" href="/musings/musings.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="Just a Minute home">
+        <img src="/assets/img/logo-jam-tagline.png" alt="Just a Minute — just for you" width="590" height="184" />
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="/">Home</a>
+        <a href="/recs/">Recs</a>
+        <a href="/musings/" aria-current="page">Musings</a>
+        <a href="/archive/">Past Issues</a>
+        <a href="/chanuka/">Chanuka</a>
+        <a href="/sponsor/">Sponsor</a>
+        <a href="/contact/">Contact</a>
+        <a class="nav-cta" href="/subscribe/">Subscribe</a>
+      </nav>
+    </div>
+  </header>
+  <div id="main" class="musings-page">
+    <div class="musings-toolbar">
+      <a class="btn btn-outline" href="./Just-a-Minute-Motherhood-Musings.pdf" download>Download PDF</a>
+    </div>
+<section class="hero">
+    <div class="eyebrow">Just a Minute · Issues #1–#99</div>
+    <h1>I’m in the <em>mood</em> for…</h1>
+    <p class="hero-sub">
+      43 Motherhood Musings from past issues of Just a Minute. Pick a mood, search for one you remember, or hit Surprise me.
+    </p>
+
+    <div class="mood-bar" role="tablist" aria-label="Filter musings by mood">
+      <button class="mood-pill active" data-filter="all" role="tab" aria-selected="true">
+        <span>All</span>
+        <span class="pill-count" id="count-all">43</span>
+      </button>
+      <button class="mood-pill" data-filter="food-for-thought" role="tab" aria-selected="false">
+        <span>💭 Food for thought</span>
+        <span class="pill-count" id="count-food-for-thought">17</span>
+      </button>
+      <button class="mood-pill" data-filter="touched" role="tab" aria-selected="false">
+        <span>💜 Touched</span>
+        <span class="pill-count" id="count-touched">15</span>
+      </button>
+      <button class="mood-pill" data-filter="hard-truth" role="tab" aria-selected="false">
+        <span>✨ Hard truth</span>
+        <span class="pill-count" id="count-hard-truth">11</span>
+      </button>
+      <button class="mood-pill surprise-pill" id="btn-surprise" role="tab" aria-selected="false">
+        <span>🎲 Surprise me</span>
+      </button>
+    </div>
+
+    <div class="search-wrap" id="search-wrap">
+      <span class="search-icon" aria-hidden="true">🔍</span>
+      <input
+        type="search"
+        id="search-input"
+        class="search-input"
+        placeholder="Search musings or authors…"
+        aria-label="Search musings"
+      />
+      <button type="button" id="search-clear" class="search-clear" aria-label="Clear search">✕</button>
+    </div>
+  </section>
+
+  <div class="main">
+    <!-- Surprise Me Spotlight -->
+    <section class="spotlight-stage" id="spotlight-stage" aria-live="polite">
+      <div class="spotlight-card" id="spotlight-card">
+        <div class="card-top" style="justify-content:center; gap:12px;">
+          <span class="mood-tag" id="sp-mood"></span>
+          <span class="issue-badge" id="sp-issue"></span>
+        </div>
+        <div class="spotlight-quote" id="sp-text"></div>
+        <div class="musing-attribution" id="sp-attr"></div>
+        <div class="musing-note" id="sp-note" style="display:inline-block; text-align:left;"></div>
+        <div class="card-actions" style="justify-content:center; margin-top:24px;">
+          <button class="action-btn" id="sp-copy">Copy</button>
+          <a class="action-btn" id="sp-wa" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+      <div class="spotlight-controls">
+        <button class="btn btn-gold" id="btn-shuffle">🎲 Pick another</button>
+        <button class="btn btn-outline" id="btn-back-grid">Back to all</button>
+      </div>
+    </section>
+
+    <!-- Grid View -->
+    <div id="grid-wrap">
+      <div class="results-meta">
+        <span id="results-label">Showing 43 musings</span>
+        <span>Copy any musing or send it on WhatsApp</span>
+      </div>
+
+      <div class="musings-grid" id="musings-grid"></div>
+
+      <div class="empty-state" id="empty-state">
+        <h3>Nothing matched that</h3>
+        <p>Try another word, or clear your search to see all 43 musings.</p>
+        <button class="btn btn-navy" id="btn-reset">Show all</button>
+      </div>
+    </div>
+
+    <!-- Bottom CTA -->
+    <section class="cta-banner">
+      <div>
+        <h2>Want a copy to print (or send to a friend)?</h2>
+        <p>
+          Download the PDF with all 43 musings grouped by mood — or sign up to get Just a Minute in your inbox every Tuesday.
+        </p>
+      </div>
+      <div class="cta-buttons">
+        <a class="btn btn-outline" href="./Just-a-Minute-Motherhood-Musings.pdf" download>
+          Download PDF
+        </a>
+        <a class="btn btn-navy" href="/subscribe/">
+          Get JAM every Tuesday
+        </a>
+      </div>
+    </section>
+  </div>
+  </div>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a href="/" aria-label="Just a Minute — just for you">
+        <img src="/assets/img/logo-jam-tagline.png" alt="Just a Minute — just for you" />
+      </a>
+      <p class="fine">The weekly email for busy, frum moms who have… just a minute.</p>
+      <div class="footer-links">
+        <a href="/recs/">Recs</a>
+        <a href="/musings/">Musings</a>
+        <a href="/archive/">Past Issues</a>
+        <a href="/chanuka/">Chanuka archive</a>
+        <a href="/sponsor/">Sponsor</a>
+        <a href="/subscribe/">Subscribe</a>
+        <a href="mailto:hi@justamin.com">hi@justamin.com</a>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/site.js"></script>
+  <script>
+
+    let MUSINGS = [];
+
+    const MOOD_META = {
+      'food-for-thought': { label: '💭 Food for thought', cls: 'food-for-thought' },
+      'touched': { label: '💜 Touched', cls: 'touched' },
+      'hard-truth': { label: '✨ Hard truth', cls: 'hard-truth' },
+    };
+
+    let activeMood = 'all';
+    let searchTerm = '';
+    let lastSurpriseId = null;
+
+    const gridEl = document.getElementById('musings-grid');
+    const gridWrap = document.getElementById('grid-wrap');
+    const searchWrap = document.getElementById('search-wrap');
+    const spotlightStage = document.getElementById('spotlight-stage');
+    const spotlightCard = document.getElementById('spotlight-card');
+    const resultsLabel = document.getElementById('results-label');
+    const emptyState = document.getElementById('empty-state');
+    const searchInput = document.getElementById('search-input');
+    const searchClear = document.getElementById('search-clear');
+
+    function formatShareText(m) {
+      let out = '“' + m.text + '”';
+      if (m.attribution) out += '\n— ' + m.attribution;
+      out += '\n\n— Just a Minute (justamin.com)';
+      return out;
+    }
+
+    function whatsappHref(m) {
+      return 'https://wa.me/?text=' + encodeURIComponent(formatShareText(m));
+    }
+
+    async function copyMusing(m, btn) {
+      const text = formatShareText(m);
+      try {
+        await navigator.clipboard.writeText(text);
+      } catch {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+      }
+      const orig = btn.textContent;
+      btn.classList.add('copied');
+      btn.textContent = 'Copied! 💜';
+      setTimeout(() => {
+        btn.classList.remove('copied');
+        btn.textContent = orig;
+      }, 1600);
+    }
+
+    function escapeHtml(str) {
+      return str
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function renderGrid() {
+      const q = searchTerm.trim().toLowerCase();
+      const filtered = MUSINGS.filter(m => {
+        const moodOk = activeMood === 'all' || m.mood === activeMood;
+        if (!moodOk) return false;
+        if (!q) return true;
+        return (
+          m.text.toLowerCase().includes(q) ||
+          (m.attribution && m.attribution.toLowerCase().includes(q)) ||
+          (m.note && m.note.toLowerCase().includes(q)) ||
+          m.issue.toLowerCase().includes(q)
+        );
+      });
+
+      gridEl.innerHTML = '';
+      if (filtered.length === 0) {
+        emptyState.classList.add('visible');
+        resultsLabel.textContent = '0 musings';
+        return;
+      }
+
+      emptyState.classList.remove('visible');
+      const moodLabel = activeMood === 'all' ? '' : ' · ' + MOOD_META[activeMood].label;
+      resultsLabel.textContent =
+        'Showing ' + filtered.length + ' ' + (filtered.length === 1 ? 'musing' : 'musings') +
+        moodLabel + (q ? ' for “' + searchTerm.trim() + '”' : '');
+
+      const frag = document.createDocumentFragment();
+      filtered.forEach(m => {
+        const meta = MOOD_META[m.mood];
+        const isLong = m.text.length > 210;
+        const card = document.createElement('article');
+        card.className = 'musing-card';
+        card.dataset.mood = m.mood;
+        card.innerHTML =
+          '<div class="card-top">' +
+            '<span class="mood-tag ' + meta.cls + '">' + meta.label + '</span>' +
+            '<span class="issue-badge">' + escapeHtml(m.issue) + '</span>' +
+          '</div>' +
+          '<p class="musing-text' + (isLong ? ' is-long' : '') + '">“' + escapeHtml(m.text) + '”</p>' +
+          (m.attribution ? '<div class="musing-attribution">— ' + escapeHtml(m.attribution) + '</div>' : '') +
+          (m.note ? '<div class="musing-note">' + escapeHtml(m.note) + '</div>' : '') +
+          '<div class="card-actions">' +
+            '<button type="button" class="action-btn copy-btn">Copy</button>' +
+            '<a class="action-btn" href="' + whatsappHref(m) + '" target="_blank" rel="noopener">WhatsApp</a>' +
+          '</div>';
+
+        card.querySelector('.copy-btn').addEventListener('click', (e) => copyMusing(m, e.currentTarget));
+        frag.appendChild(card);
+      });
+      gridEl.appendChild(frag);
+    }
+
+    function pickRandomMusing() {
+      const pool = activeMood === 'all' ? MUSINGS : MUSINGS.filter(m => m.mood === activeMood);
+      const candidates = pool.length > 1 ? pool.filter(m => m.id !== lastSurpriseId) : pool;
+      const pick = candidates[Math.floor(Math.random() * candidates.length)];
+      lastSurpriseId = pick.id;
+
+      spotlightCard.classList.add('shuffling');
+      setTimeout(() => {
+        const meta = MOOD_META[pick.mood];
+        const spMood = document.getElementById('sp-mood');
+        spMood.className = 'mood-tag ' + meta.cls;
+        spMood.textContent = meta.label;
+        document.getElementById('sp-issue').textContent = pick.issue;
+
+        const spText = document.getElementById('sp-text');
+        spText.textContent = '“' + pick.text + '”';
+        spText.className = 'spotlight-quote' + (pick.text.length > 210 ? ' long-quote' : '');
+
+        const spAttr = document.getElementById('sp-attr');
+        spAttr.textContent = pick.attribution ? '— ' + pick.attribution : '';
+        spAttr.style.display = pick.attribution ? 'block' : 'none';
+
+        const spNote = document.getElementById('sp-note');
+        spNote.textContent = pick.note || '';
+        spNote.style.display = pick.note ? 'inline-block' : 'none';
+
+        const spCopy = document.getElementById('sp-copy');
+        spCopy.onclick = () => copyMusing(pick, spCopy);
+        document.getElementById('sp-wa').href = whatsappHref(pick);
+
+        spotlightCard.classList.remove('shuffling');
+      }, 160);
+    }
+
+    function setSurpriseMode(on) {
+      spotlightStage.classList.toggle('active', on);
+      gridWrap.style.display = on ? 'none' : 'block';
+      searchWrap.style.display = on ? 'none' : 'block';
+      document.getElementById('btn-surprise').classList.toggle('active', on);
+      if (on) {
+        document.querySelectorAll('.mood-pill[data-filter]').forEach(b => {
+          b.classList.remove('active');
+          b.setAttribute('aria-selected', 'false');
+        });
+        pickRandomMusing();
+      }
+    }
+
+    document.querySelectorAll('.mood-pill[data-filter]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeMood = btn.dataset.filter;
+        setSurpriseMode(false);
+        document.querySelectorAll('.mood-pill[data-filter]').forEach(b => {
+          const isAct = b === btn;
+          b.classList.toggle('active', isAct);
+          b.setAttribute('aria-selected', isAct ? 'true' : 'false');
+        });
+        renderGrid();
+      });
+    });
+
+    document.getElementById('btn-surprise').addEventListener('click', () => setSurpriseMode(true));
+    document.getElementById('btn-shuffle').addEventListener('click', pickRandomMusing);
+
+    document.getElementById('btn-back-grid').addEventListener('click', () => {
+      setSurpriseMode(false);
+      const activeBtn = document.querySelector('.mood-pill[data-filter="' + activeMood + '"]') || document.querySelector('.mood-pill[data-filter="all"]');
+      activeBtn.classList.add('active');
+      activeBtn.setAttribute('aria-selected', 'true');
+      renderGrid();
+    });
+
+    searchInput.addEventListener('input', () => {
+      searchTerm = searchInput.value;
+      searchClear.classList.toggle('visible', searchTerm.length > 0);
+      renderGrid();
+    });
+
+    searchClear.addEventListener('click', () => {
+      searchTerm = '';
+      searchInput.value = '';
+      searchClear.classList.remove('visible');
+      searchInput.focus();
+      renderGrid();
+    });
+
+    document.getElementById('btn-reset').addEventListener('click', () => {
+      activeMood = 'all';
+      searchTerm = '';
+      searchInput.value = '';
+      searchClear.classList.remove('visible');
+      document.querySelectorAll('.mood-pill[data-filter]').forEach(b => {
+        b.classList.toggle('active', b.dataset.filter === 'all');
+      });
+      renderGrid();
+    });
+
+    function bootMusings() {
+    document.getElementById('count-all').textContent = MUSINGS.length;
+    document.getElementById('count-food-for-thought').textContent = MUSINGS.filter(m => m.mood === 'food-for-thought').length;
+    document.getElementById('count-touched').textContent = MUSINGS.filter(m => m.mood === 'touched').length;
+    document.getElementById('count-hard-truth').textContent = MUSINGS.filter(m => m.mood === 'hard-truth').length;
+
+        renderGrid();
+    }
+    fetch("./musings.json")
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        MUSINGS = Array.isArray(data) ? data : [];
+        bootMusings();
+      })
+      .catch(function () {
+        document.getElementById("results-label").textContent = "Musings could not be loaded. Please refresh, or download the PDF.";
+      });
+
+  </script>
+</body>
+</html>
