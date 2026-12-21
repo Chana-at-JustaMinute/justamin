@@ -14,7 +14,13 @@ REQUIRED_CORE = [
     "index.html",
     "recs/index.html",
     "musings/index.html",
+    "musings/musings.json",
+    "musings/musings.css",
+    "musings/Just-a-Minute-Motherhood-Musings.pdf",
     "sponsor/index.html",
+    "sponsor/sponsor.css",
+    "sponsor/assets/jam-logo-mug.png",
+    "sponsor/Just-a-Minute-Media-Kit-2027.pdf",
     "archive/index.html",
     "contact/index.html",
     "subscribe/index.html",
@@ -186,6 +192,15 @@ def main() -> int:
 
     if not beehiiv_home:
         errors.append("homepage Beehiiv form 88af07a9-26d9-421c-8414-c99395c71a14 not found")
+
+    musings_html = (ROOT / "musings/index.html").read_text(encoding="utf-8", errors="replace")
+    if "./musings.json" not in musings_html:
+        errors.append("musings page does not load musings.json")
+    if "Just-a-Minute-Motherhood-Musings.pdf" not in musings_html:
+        errors.append("musings page is missing the PDF download link")
+    sponsor_html = (ROOT / "sponsor/index.html").read_text(encoding="utf-8", errors="replace")
+    if "Just-a-Minute-Media-Kit-2027.pdf" not in sponsor_html:
+        errors.append("sponsor page is missing the media kit PDF download link")
 
     # Chanuka game data printables
     data = (ROOT / "chanuka/assets/chanuka-games-data.js").read_text(encoding="utf-8", errors="replace")

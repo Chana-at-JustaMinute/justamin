@@ -1,12 +1,9 @@
-# Sponsor / Advertise mount
+# Sponsor / Media Kit
 
-This page is the public sponsor slot for the refreshed Media Kit.
+The 2027 media kit is mounted on this page.
 
-To drop in the new kit:
-
-1. Replace the contents of `#sponsor-kit` in `sponsor/index.html`.
-2. Keep the shared header, footer, and `/assets/css/site.css`.
-3. Existing partner landing pages remain at `/ads/` and `/ads-2026/` so past links keep working.
+- PDF: `Just-a-Minute-Media-Kit-2027.pdf`
+- Logo asset: `assets/jam-logo-mug.png`
+- Styles: `sponsor.css`, scoped under `.sponsor-page`
 
 `/advertise/` redirects here.
-Contact: `hi@justamin.com`

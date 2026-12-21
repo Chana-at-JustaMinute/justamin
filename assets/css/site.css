@@ -246,11 +246,21 @@ h2 {
   border-radius: 24px;
   padding: 28px;
   box-shadow: var(--shadow);
+  max-width: 100%;
+  overflow: hidden;
+}
+.beehiiv-wrap {
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
 }
 .beehiiv-embed {
   display: block;
-  width: 500px;
-  max-width: none;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   height: 371px;
   min-height: 371px;
   margin: 8px auto 0;
@@ -258,14 +268,19 @@ h2 {
   background: transparent;
 }
 @media (max-width: 560px) {
-  .subscribe-panel { overflow: hidden; }
+  .subscribe-panel { padding: 20px 12px; }
+  .beehiiv-wrap {
+    height: 268px;
+    overflow: hidden;
+  }
   .beehiiv-embed {
     width: 500px;
     max-width: none;
     height: 371px;
     min-height: 371px;
-    margin: -70px 0 -40px 50%;
-    transform: translateX(-50%) scale(0.68);
+    margin: 0;
+    flex: 0 0 500px;
+    transform: scale(0.68);
     transform-origin: top center;
   }
 }
