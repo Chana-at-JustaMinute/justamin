@@ -4,36 +4,36 @@
 
 @font-face {
   font-family: 'Brittany Signature';
-  src: url('https://chanuka.justamin.com/assets/fonts/BrittanySignature.ttf') format('truetype');
+  src: url('/chanuka/assets/fonts/BrittanySignature.ttf') format('truetype');
   font-display: swap;
 }
 @font-face {
   font-family: 'League Spartan';
-  src: url('https://chanuka.justamin.com/assets/fonts/LeagueSpartan-300.ttf') format('truetype');
+  src: url('/chanuka/assets/fonts/LeagueSpartan-300.ttf') format('truetype');
   font-weight: 300;
   font-display: swap;
 }
 @font-face {
   font-family: 'League Spartan';
-  src: url('https://chanuka.justamin.com/assets/fonts/LeagueSpartan-700.ttf') format('truetype');
+  src: url('/chanuka/assets/fonts/LeagueSpartan-700.ttf') format('truetype');
   font-weight: 700;
   font-display: swap;
 }
 @font-face {
   font-family: 'Glacial Indifference';
-  src: url('https://chanuka.justamin.com/assets/fonts/GlacialIndifference-Regular.otf') format('opentype');
+  src: url('/chanuka/assets/fonts/GlacialIndifference-Regular.otf') format('opentype');
   font-weight: 400;
   font-display: swap;
 }
 @font-face {
   font-family: 'Glacial Indifference';
-  src: url('https://chanuka.justamin.com/assets/fonts/GlacialIndifference-Bold.otf') format('opentype');
+  src: url('/chanuka/assets/fonts/GlacialIndifference-Bold.otf') format('opentype');
   font-weight: 700;
   font-display: swap;
 }
 @font-face {
   font-family: 'Glacial Indifference';
-  src: url('https://chanuka.justamin.com/assets/fonts/GlacialIndifference-Italic.otf') format('opentype');
+  src: url('/chanuka/assets/fonts/GlacialIndifference-Italic.otf') format('opentype');
   font-style: italic;
   font-display: swap;
 }
