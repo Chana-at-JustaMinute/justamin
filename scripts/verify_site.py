@@ -150,7 +150,7 @@ def main() -> int:
         rel = str(page.relative_to(ROOT))
         if rel in {"index.html", "recs/index.html", "musings/index.html", "sponsor/index.html",
                    "archive/index.html", "contact/index.html", "subscribe/index.html",
-                   "chanuka/index.html", "crossword/index.html"}:
+                   "chanuka/index.html", "crossword/index.html", "drop-expired/index.html"}:
             for key in ("description", "og:title", "twitter:title", "og:site_name"):
                 if not parser.meta.get(key):
                     errors.append(f"{rel}: missing meta {key}")
@@ -201,6 +201,19 @@ def main() -> int:
     sponsor_html = (ROOT / "sponsor/index.html").read_text(encoding="utf-8", errors="replace")
     if "Just-a-Minute-Media-Kit-2027.pdf" not in sponsor_html:
         errors.append("sponsor page is missing the media kit PDF download link")
+
+    expired = (ROOT / "drop-expired/index.html").read_text(encoding="utf-8", errors="replace")
+    if "subscribe-forms.beehiiv.com/88af07a9-26d9-421c-8414-c99395c71a14" not in expired:
+        errors.append("drop-expired page is missing the Beehiiv signup form")
+    if "Tuesday morning" in expired:
+        errors.append("drop-expired page contains 'Tuesday morning'")
+    for folder in [
+        "one-extended-access", "two-extended-access", "three-extended-access",
+        "four-extended-access", "five-extended-access", "six-extended-access",
+    ]:
+        text = (ROOT / folder / "index.html").read_text(encoding="utf-8", errors="replace")
+        if "drop-expired" not in text:
+            errors.append(f"{folder} does not redirect to drop-expired")
 
     # Chanuka game data printables
     data = (ROOT / "chanuka/assets/chanuka-games-data.js").read_text(encoding="utf-8", errors="replace")
