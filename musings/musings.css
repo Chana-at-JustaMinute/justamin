@@ -128,7 +128,7 @@
     }
 
     .musings-page .hero h1 {
-      font-family: 'Bitter', Georgia, serif;
+      font-family: "League Spartan", Georgia, serif;
       font-size: clamp(2.1rem, 4.6vw, 3.25rem);
       font-weight: 600;
       line-height: 1.15;
@@ -319,7 +319,7 @@
     }
 
     .musings-page .spotlight-quote {
-      font-family: 'Bitter', Georgia, serif;
+      font-family: "Glacial Indifference", sans-serif;
       font-size: clamp(1.3rem, 2.5vw, 1.72rem);
       font-weight: 500;
       line-height: 1.52;
@@ -438,7 +438,7 @@
     }
 
     .musings-page .musing-text {
-      font-family: 'Bitter', Georgia, serif;
+      font-family: "Glacial Indifference", sans-serif;
       font-size: 1.08rem;
       font-weight: 500;
       line-height: 1.56;
@@ -466,7 +466,7 @@
       margin-top: 10px;
       padding-left: 11px;
       border-left: 2.5px solid var(--jam-blush);
-      font-family: 'Bitter', Georgia, serif;
+      font-family: "Glacial Indifference", sans-serif;
       font-style: italic;
       font-size: 0.86rem;
       color: var(--jam-mauve-dark);
@@ -525,7 +525,7 @@
 
     .musings-page .empty-state.visible { display: block; }
     .musings-page .empty-state h3 {
-      font-family: 'Bitter', Georgia, serif;
+      font-family: "Glacial Indifference", sans-serif;
       color: var(--jam-navy);
       margin-bottom: 8px;
     }
@@ -556,7 +556,7 @@
 }
 
     .musings-page .cta-banner h2 {
-      font-family: 'Bitter', Georgia, serif;
+      font-family: "Glacial Indifference", sans-serif;
       font-size: clamp(1.4rem, 2.8vw, 1.85rem);
       color: var(--jam-navy);
       line-height: 1.25;

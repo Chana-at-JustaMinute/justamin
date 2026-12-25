@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Put It Away | Just a Minute</title>
+  <meta name="description" content="A one-minute daily game for moms with full hands. Can you beat your friend?" />
+  <link rel="canonical" href="https://justamin.com/games/put-it-away/" />
+  <meta property="og:site_name" content="Just a Minute" />
+  <meta property="og:title" content="Put It Away" />
+  <meta property="og:description" content="A one-minute daily game for moms with full hands. Can you beat your friend?" />
+  <meta property="og:url" content="https://justamin.com/games/put-it-away/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://justamin.com/assets/img/og-jam.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Put It Away" />
+  <meta name="twitter:image" content="https://justamin.com/assets/img/og-jam.png" />
+  <link rel="icon" type="image/png" href="/assets/img/favicon-jam-mug.png" />
+  <link rel="stylesheet" href="/assets/css/site.css" />
+  <link rel="stylesheet" href="/games/put-it-away/game.css" />
+</head>
+<body>
+  <main class="game" id="main">
+    <a class="logo" href="/games/"><img id="logo" src="/assets/img/jam-logo-mug.png" alt="Just a Minute games" width="876" height="165" /></a>
+    <section id="start" aria-label="Start">
+      <div class="mid">
+        <p id="dare" hidden></p>
+        <h1>Put It Away</h1>
+        <p class="lede">Everything is landing in your hands. You have one minute.</p>
+        <ul class="how">
+          <li><b aria-hidden="true">🧦🧺</b><span>Tap where each thing goes</span></li>
+          <li><b aria-hidden="true">☕</b><span>See your coffee? Drink it while it’s hot</span></li>
+        </ul>
+      </div>
+      <p id="today-room"></p>
+      <button class="big" id="go" type="button">Start my minute</button>
+      <button class="quiet" id="mine" type="button" hidden>See today’s card</button>
+    </section>
+    <section id="play" aria-label="Game" hidden>
+      <div class="top"><div><strong id="clock">60</strong> sec</div><div id="room"></div><div><strong id="count">0</strong> away</div></div>
+      <div class="track"><i id="bar"></i></div>
+      <div class="stage">
+        <div class="item" id="item"><span id="emoji" aria-hidden="true"></span><strong id="word"></strong></div>
+        <div class="fuse"><i id="fuse"></i></div>
+        <p id="note" aria-live="polite"></p>
+        <button class="big" id="sip" type="button" hidden>Drink it</button>
+      </div>
+      <div class="places" id="places" role="group" aria-label="Where does it go?"></div>
+    </section>
+    <section id="end" aria-label="Your card" hidden>
+      <p class="hug">You took your minute. Now go hug your kids.</p>
+      <p id="beatline" hidden></p>
+      <img id="card" alt="" width="1080" height="1200" />
+      <p id="plain" hidden></p>
+      <a class="big" id="send" href="https://wa.me/" target="_blank" rel="noopener">Challenge a friend on WhatsApp</a>
+      <p class="hint">Press and hold the card to save it.</p>
+      <p id="taken"></p>
+      <div class="join">
+        <h2>Want a minute like this every Tuesday?</h2>
+        <p>One short, warm email for frum moms. Free.</p>
+        <div class="beehiiv-wrap"><iframe class="beehiiv-embed" title="Subscribe to Just a Minute" frameborder="0" scrolling="no" loading="lazy" src="https://subscribe-forms.beehiiv.com/88af07a9-26d9-421c-8414-c99395c71a14?utm_source=justamin.com&amp;utm_medium=put-it-away"></iframe></div>
+      </div>
+      <button class="quiet" id="again" type="button">Play again for fun</button>
+    </section>
+    <section id="rest" aria-label="Resting" hidden>
+      <div class="mid"><h1 id="rest-title">Good Shabbos</h1><p class="lede">The game is resting too. Your streak is safe.</p></div>
+    </section>
+    <p class="more"><a href="/games/">More games</a></p>
+  </main>
+  <script src="/games/put-it-away/game.js"></script>
+</body>
+</html>

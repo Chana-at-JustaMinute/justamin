@@ -1,8 +1,8 @@
 /* Just a Minute — core site
    Colors: lavender #E7E6F7 / #F4F3FB · blush #E3D0D8 · navy #133C55
            mauve #827081 / #5B4D5C · gold #C49A6C / #755C1B
-   Type: Gistesy (script accent) · Bitter (headings) · Manrope / Poppins (UI)
-         Glacial Indifference (body) */
+   Type: Gistesy (script accent) · League Spartan (headings)
+         Glacial Indifference (body, buttons) */
 
 @font-face {
   font-family: "Gistesy";
@@ -58,6 +58,13 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "League Spartan";
+  src: url("../fonts/LeagueSpartan-700.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+
 :root {
   color-scheme: light;
   --navy: #133C55;
@@ -73,8 +80,8 @@
   --shadow: 0 10px 28px rgba(19, 60, 85, 0.08);
   --radius: 18px;
   --script: "Gistesy", cursive;
-  --heading: "Bitter", Georgia, serif;
-  --ui: "Manrope", "Poppins", sans-serif;
+  --heading: "League Spartan", "Glacial Indifference", sans-serif;
+  --ui: "Glacial Indifference", "Manrope", sans-serif;
   --body: "Glacial Indifference", "Manrope", sans-serif;
   --max: 1080px;
 }
@@ -124,7 +131,7 @@ a:hover { color: var(--gold); }
   gap: 16px;
   min-height: 68px;
 }
-.brand img { height: 42px; width: auto; }
+.brand img { height: 34px; width: auto; }
 .nav-toggle {
   display: none;
   border: 1px solid var(--navy);
@@ -365,7 +372,7 @@ h2 {
   justify-items: center;
   text-align: center;
 }
-.footer-inner img { height: 48px; width: auto; }
+.footer-inner img { height: 34px; width: auto; }
 .footer-links {
   display: flex;
   flex-wrap: wrap;
@@ -398,5 +405,64 @@ h2 {
   .site-nav a { padding: 10px 4px; }
   .card-grid, .recs-grid, .quote-grid { grid-template-columns: 1fr; }
   .hero { padding-top: 36px; }
-  .brand img { height: 36px; }
+  .brand img { height: 29px; }
+}
+
+/* ---- finds, tips, answers, games ---- */
+[hidden] { display: none !important; }
+h1 { letter-spacing: -.01em; line-height: 1.02; }
+.nav-toggle { min-height: 44px; min-width: 72px; align-items: center; justify-content: center; font-weight: 700; font-size: 1rem; }
+.btn, .chip { min-height: 44px; font-weight: 700; }
+.pagehead { padding: 40px 0 18px; }
+.pagehead h1 { font-size: clamp(2.6rem, 9vw, 4.4rem); max-width: 14ch; }
+.pagehead .lede { margin-bottom: 0; }
+.search { width: 100%; min-height: 54px; border: 2px solid var(--navy); border-radius: 14px; background: #fff; color: var(--navy); font: 400 1.08rem var(--body); padding: 0 16px; margin: 0 0 12px; }
+.search::placeholder { color: #6F5F6E; }
+.chips { display: flex; gap: 8px; overflow-x: auto; padding: 2px 0 12px; margin: 0; scrollbar-width: none; }
+.chips::-webkit-scrollbar { display: none; }
+.chips .chip { flex: none; background: #fff; }
+.chips .chip[aria-pressed="true"] { background: var(--navy); color: #fff; }
+.count { color: var(--mauve-dk); margin: 0 0 8px; }
+.shelf { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 36px; }
+.shelf > li { border-top: 1px solid rgba(19, 60, 85, .18); }
+.find { display: grid; grid-template-columns: 58px minmax(0, 1fr); gap: 14px; padding: 16px 0; text-decoration: none; color: var(--mauve-dk); align-items: start; min-height: 88px; }
+.find .pic { font-size: 1.9rem; line-height: 58px; height: 58px; text-align: center; background: #fff; border-radius: 14px; }
+.find strong { display: block; color: var(--navy); font-size: 1.12rem; line-height: 1.25; }
+a.find strong { text-decoration: underline; text-decoration-color: var(--sand); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+a.find:hover strong { text-decoration-color: var(--navy); }
+.find small { font-size: .92rem; color: #6A5B69; }
+.find .tt { color: var(--gold); font-weight: 700; }
+.zero { background: #fff; border-radius: 16px; padding: 22px; color: var(--navy); }
+.joinband { background: var(--navy); color: #fff; padding: 40px 0; margin-top: 34px; }
+.joinband h2 { color: #fff; max-width: 18ch; }
+.joinband p { max-width: 36rem; margin: 0 0 18px; }
+.joinband a { color: #fff; }
+.joinband .panel { background: #fff; border-radius: 18px; padding: 10px; max-width: 540px; }
+.joinband + .site-footer, main:has(.joinband:last-child) + .site-footer { margin-top: 0; }
+.preview-form { padding: 22px; text-align: center; color: var(--navy); }
+.fine2 { font-size: .92rem; color: #6A5B69; padding: 18px 0 0; }
+.qs { display: grid; gap: 10px; margin: 0 0 22px; }
+.qs button { text-align: left; border: 2px solid transparent; background: #fff; color: var(--navy); border-radius: 16px; padding: 16px 18px; font: 700 1.15rem/1.25 var(--body); cursor: pointer; min-height: 56px; }
+.qs button[aria-pressed="true"] { border-color: var(--navy); }
+.answers { list-style: none; padding: 0; margin: 0; columns: 3 280px; column-gap: 14px; }
+.answers li { break-inside: avoid; background: #fff; border-radius: 16px 16px 16px 4px; padding: 18px; margin: 0 0 14px; color: var(--navy); font-size: 1.06rem; }
+.answers li.top { background: var(--navy); color: #fff; font: 700 1.5rem/1.2 var(--heading); }
+.answers small { display: block; margin-top: 10px; font: 700 .95rem var(--body); color: #6A5B69; }
+.answers .top small { color: var(--blush); }
+.gamegrid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 16px; }
+.gcard { display: flex; flex-direction: column; justify-content: flex-end; border-radius: 22px; padding: 24px; min-height: 210px; text-decoration: none; background: #fff; color: var(--mauve-dk); }
+.gcard h2 { margin: 0 0 6px; font-size: 1.7rem; }
+.gcard p { margin: 0; }
+.gcard .ico { font-size: 3.2rem; line-height: 1.1; margin-bottom: auto; padding-bottom: 14px; }
+.gcard.big { grid-row: span 3; background: var(--navy); color: #fff; min-height: 420px; }
+.gcard.big h2 { color: #fff; font-size: clamp(2.8rem, 8vw, 4.4rem); line-height: .92; }
+.gcard.big .ico { font-size: clamp(3.4rem, 17vw, 5rem); white-space: nowrap; }
+.gcard.big .go { display: block; background: var(--sand); color: #0D3044; border-radius: 14px; text-align: center; font-weight: 700; font-size: 1.1rem; padding: 17px; margin-top: 20px; }
+.gcard.blush { background: var(--blush); color: var(--navy); }
+.two { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+@media (max-width: 720px) {
+  .shelf, .gamegrid { grid-template-columns: minmax(0, 1fr); }
+  .pagehead { padding-top: 28px; }
+  .gcard { min-height: 150px; }
+  .gcard.big { min-height: 380px; }
 }

@@ -3,76 +3,84 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Tried &amp; True Recs | Just a Minute</title>
-  <meta name="description" content="Tried &amp; True recommendations from Just a Minute — practical finds for frum moms, with an easy category filter." />
+  <title>Our favorite finds | Just a Minute</title>
+  <meta name="description" content="Every find worth sharing from 100+ issues of Just a Minute, searchable in a few seconds." />
   <link rel="canonical" href="https://justamin.com/recs/" />
   <meta property="og:site_name" content="Just a Minute" />
-  <meta property="og:title" content="Tried &amp; True Recs | Just a Minute" />
-  <meta property="og:description" content="Tried &amp; True recommendations from Just a Minute." />
+  <meta property="og:title" content="Our favorite finds" />
+  <meta property="og:description" content="Every find worth sharing from 100+ issues of Just a Minute, searchable in a few seconds." />
   <meta property="og:url" content="https://justamin.com/recs/" />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://justamin.com/assets/img/og-jam.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Tried &amp; True Recs | Just a Minute" />
+  <meta name="twitter:title" content="Our favorite finds" />
   <meta name="twitter:image" content="https://justamin.com/assets/img/og-jam.png" />
   <link rel="icon" type="image/png" href="/assets/img/favicon-jam-mug.png" />
-  <link rel="shortcut icon" href="/favicon.ico" />
   <link rel="stylesheet" href="/assets/css/site.css" />
 </head>
-<body>
+<body data-page="recs">
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="/" aria-label="Just a Minute home">
-        <img src="/assets/img/logo-jam-tagline.png" alt="Just a Minute — just for you" width="590" height="184" />
+        <img src="/assets/img/jam-logo-mug.png" alt="Just a Minute" width="876" height="165" />
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav class="site-nav" id="site-nav" aria-label="Main">
         <a href="/">Home</a>
-        <a href="/recs/" aria-current="page">Recs</a>
+        <a href="/recs/" aria-current="page">Finds</a>
+        <a href="/status/">Status</a>
+        <a href="/games/">Games</a>
         <a href="/musings/">Musings</a>
-        <a href="/archive/">Past Issues</a>
-        <a href="/chanuka/">Chanuka</a>
-        <a href="/sponsor/">Sponsor</a>
-        <a href="/contact/">Contact</a>
+        <a href="/archive/">Past issues</a>
         <a class="nav-cta" href="/subscribe/">Subscribe</a>
       </nav>
     </div>
   </header>
   <main id="main">
-    <section class="hero">
+    <section class="pagehead"><div class="wrap">
+      <h1>What was that thing you shared?</h1>
+      <p class="lede">It’s here. Our favorite finds from the email and from status.</p>
+    </div></section>
+    <section class="section"><div class="wrap">
+        <label class="skip" for="search">Search</label>
+        <input class="search" id="search" type="search" placeholder="Try hamper, freezer or bath" autocomplete="off" />
+        <div class="chips" id="chips" role="group" aria-label="Categories"></div>
+        <p class="count" id="count" aria-live="polite"></p>
+        <ul class="shelf" id="list"></ul>
+        <div class="zero" id="zero" hidden>Nothing matches that. <button class="btn btn-soft" id="clear" type="button">Show everything</button></div>
+        <p class="fine2">As an Amazon Associate, Just a Minute earns from qualifying purchases, at no extra cost to you.</p>
+    </div></section>
+    <section class="joinband" id="join">
       <div class="wrap">
-        <p class="kicker">Tried &amp; True</p>
-        <h1>Recommendations</h1>
-        <p class="lede">Things that earned a place in real homes. Filter by category, then tap through if something looks useful.</p>
-        <p class="muted" id="recsDisclosure">Some Amazon links support Just a Minute at no extra cost to you.</p>
-      </div>
-    </section>
-    <section class="section">
-      <div class="wrap">
-        <div class="filters" id="recsFilters" aria-label="Filter recommendations"></div>
-        <div class="recs-grid" id="recsGrid"></div>
-        <div class="empty" id="recsEmpty">
-          Tried &amp; True items will show up here as soon as they are added to the recs list. If you were looking for a recommendation from a recent issue, write to hi@justamin.com.
-        </div>
+        <h2>Get the next find first</h2>
+        <p>New ones land in the Tuesday email. It’s free, and it takes about a minute to read.</p>
+        <div class="panel"><div class="beehiiv-wrap"><iframe class="beehiiv-embed" title="Subscribe to Just a Minute" frameborder="0" scrolling="no" loading="lazy" src="https://subscribe-forms.beehiiv.com/88af07a9-26d9-421c-8414-c99395c71a14?utm_source=justamin.com&amp;utm_medium=finds"></iframe></div></div>
       </div>
     </section>
   </main>
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <a href="/"><img src="/assets/img/logo-jam-tagline.png" alt="Just a Minute — just for you" /></a>
-      <p class="fine">The weekly email for busy, frum moms who have… just a minute.</p>
+      <a href="/"><img src="/assets/img/jam-logo-mug.png" alt="Just a Minute" width="876" height="165" /></a>
+      <p class="fine">The weekly email for busy, frum moms who have just a minute.</p>
       <div class="footer-links">
-        <a href="/recs/">Recs</a>
+        <a href="/recs/">Finds</a>
+        <a href="/status/">Status</a>
+        <a href="/games/">Games</a>
         <a href="/musings/">Musings</a>
-        <a href="/archive/">Past Issues</a>
+        <a href="/archive/">Past issues</a>
+        <a href="/wondering/">Reader answers</a>
+        <a href="/best-of/">Best tips</a>
+        <a href="/crossword/">Crossword maker</a>
+        <a href="/chanuka/">Chanuka games</a>
         <a href="/sponsor/">Sponsor</a>
+        <a href="/contact/">Contact</a>
         <a href="/subscribe/">Subscribe</a>
         <a href="mailto:hi@justamin.com">hi@justamin.com</a>
       </div>
     </div>
   </footer>
   <script src="/assets/js/site.js"></script>
-  <script src="/assets/js/recs.js"></script>
+  <script src="/assets/js/shelf.js"></script>
 </body>
 </html>

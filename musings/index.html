@@ -25,17 +25,16 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="/" aria-label="Just a Minute home">
-        <img src="/assets/img/logo-jam-tagline.png" alt="Just a Minute — just for you" width="590" height="184" />
+        <img src="/assets/img/jam-logo-mug.png" alt="Just a Minute" width="876" height="165" />
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav class="site-nav" id="site-nav" aria-label="Main">
         <a href="/">Home</a>
-        <a href="/recs/">Recs</a>
+        <a href="/recs/">Finds</a>
+        <a href="/status/">Status</a>
+        <a href="/games/">Games</a>
         <a href="/musings/" aria-current="page">Musings</a>
-        <a href="/archive/">Past Issues</a>
-        <a href="/chanuka/">Chanuka</a>
-        <a href="/sponsor/">Sponsor</a>
-        <a href="/contact/">Contact</a>
+        <a href="/archive/">Past issues</a>
         <a class="nav-cta" href="/subscribe/">Subscribe</a>
       </nav>
     </div>
@@ -65,11 +64,11 @@
         <span class="pill-count" id="count-touched">15</span>
       </button>
       <button class="mood-pill" data-filter="hard-truth" role="tab" aria-selected="false">
-        <span>✨ Hard truth</span>
+        <span>🪞 Hard truth</span>
         <span class="pill-count" id="count-hard-truth">11</span>
       </button>
       <button class="mood-pill surprise-pill" id="btn-surprise" role="tab" aria-selected="false">
-        <span>🎲 Surprise me</span>
+        <span>✨ Surprise me</span>
       </button>
     </div>
 
@@ -103,7 +102,7 @@
         </div>
       </div>
       <div class="spotlight-controls">
-        <button class="btn btn-gold" id="btn-shuffle">🎲 Pick another</button>
+        <button class="btn btn-gold" id="btn-shuffle">✨ Pick another</button>
         <button class="btn btn-outline" id="btn-back-grid">Back to all</button>
       </div>
     </section>
@@ -145,16 +144,20 @@
   </div>
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <a href="/" aria-label="Just a Minute — just for you">
-        <img src="/assets/img/logo-jam-tagline.png" alt="Just a Minute — just for you" />
-      </a>
-      <p class="fine">The weekly email for busy, frum moms who have… just a minute.</p>
+      <a href="/"><img src="/assets/img/jam-logo-mug.png" alt="Just a Minute" width="876" height="165" /></a>
+      <p class="fine">The weekly email for busy, frum moms who have just a minute.</p>
       <div class="footer-links">
-        <a href="/recs/">Recs</a>
+        <a href="/recs/">Finds</a>
+        <a href="/status/">Status</a>
+        <a href="/games/">Games</a>
         <a href="/musings/">Musings</a>
-        <a href="/archive/">Past Issues</a>
-        <a href="/chanuka/">Chanuka archive</a>
+        <a href="/archive/">Past issues</a>
+        <a href="/wondering/">Reader answers</a>
+        <a href="/best-of/">Best tips</a>
+        <a href="/crossword/">Crossword maker</a>
+        <a href="/chanuka/">Chanuka games</a>
         <a href="/sponsor/">Sponsor</a>
+        <a href="/contact/">Contact</a>
         <a href="/subscribe/">Subscribe</a>
         <a href="mailto:hi@justamin.com">hi@justamin.com</a>
       </div>
@@ -168,7 +171,7 @@
     const MOOD_META = {
       'food-for-thought': { label: '💭 Food for thought', cls: 'food-for-thought' },
       'touched': { label: '💜 Touched', cls: 'touched' },
-      'hard-truth': { label: '✨ Hard truth', cls: 'hard-truth' },
+      'hard-truth': { label: '🪞 Hard truth', cls: 'hard-truth' },
     };
 
     let activeMood = 'all';

@@ -30,7 +30,7 @@
     
     
     .sponsor-page h1, .sponsor-page h2, .sponsor-page h3, .sponsor-page .serif {
-      font-family: 'Bitter', Georgia, serif;
+      font-family: "League Spartan", Georgia, serif;
       color: var(--jam-navy);
       line-height: 1.24;
       font-weight: 600;
@@ -133,7 +133,7 @@
       max-width: 540px;
     }
     .sponsor-page .hero-tagline {
-      font-family: 'Bitter', Georgia, serif;
+      font-family: "League Spartan", Georgia, serif;
       font-style: italic;
       font-size: 0.98rem;
       color: var(--jam-mauve);
@@ -179,7 +179,7 @@
       box-shadow: var(--shadow-sm);
     }
     .sponsor-page .stat-num {
-      font-family: 'Bitter', Georgia, serif;
+      font-family: "League Spartan", Georgia, serif;
       font-size: 1.9rem;
       font-weight: 700;
       color: var(--jam-navy);
@@ -297,7 +297,7 @@
     }
     .sponsor-page .pkg-top h3 { font-size: 1.45rem; }
     .sponsor-page .pkg-price {
-      font-family: 'Bitter', Georgia, serif;
+      font-family: "League Spartan", Georgia, serif;
       font-size: 2rem;
       font-weight: 700;
       color: var(--jam-navy);
@@ -359,7 +359,7 @@
       flex-wrap: wrap;
     }
     .sponsor-page .custom-box h4 {
-      font-family: 'Bitter', Georgia, serif;
+      font-family: "League Spartan", Georgia, serif;
       font-size: 1.08rem;
       color: var(--jam-navy);
       margin-bottom: 4px;
@@ -388,7 +388,7 @@
       gap: 14px;
     }
     .sponsor-page .sponsor-card blockquote {
-      font-family: 'Bitter', Georgia, serif;
+      font-family: "League Spartan", Georgia, serif;
       font-style: italic;
       font-size: 1rem;
       line-height: 1.5;
@@ -443,7 +443,7 @@
       gap: 10px;
     }
     .sponsor-page .reader-card p {
-      font-family: 'Bitter', Georgia, serif;
+      font-family: "League Spartan", Georgia, serif;
       font-style: italic;
       font-size: 0.94rem;
       color: var(--jam-navy);
@@ -502,7 +502,7 @@
       padding: 20px;
     }
     .sponsor-page .faq-card h4 {
-      font-family: 'Bitter', Georgia, serif;
+      font-family: "League Spartan", Georgia, serif;
       font-size: 0.98rem;
       color: var(--jam-navy);
       margin-bottom: 6px;
